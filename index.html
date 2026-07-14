@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Ayca 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="heartsCanvas"></canvas>
+<canvas id="confettiCanvas"></canvas>
+
+<!-- ============ HERO ============ -->
+<section id="hero">
+  <h1>Untuk Ayca 💗</h1>
+  <p class="sub">ada surat kecil buat kamu, IBUZZZ...</p>
+
+  <div class="envelope-wrap" id="envelopeBtn">
+    <div class="envelope">
+      <div class="env-shadow-fold"></div>
+      <div class="env-body"></div>
+      <div class="env-label">Buka aku ✨</div>
+      <div class="env-flap"></div>
+      <div class="env-seal">A</div>
+    </div>
+  </div>
+  <div class="hint">👆 klik amplopnya</div>
+</section>
+
+<!--  LETTER -->
+<section id="letter">
+  <div class="letter-card">
+    <h2 class="letter-title">Happy Birthday, Ayca 🎂</h2>
+    <div id="typewriter"></div>
+    <button class="next-btn" id="nextBtn">Lanjut ke kejutan berikutnya 🎁</button>
+  </div>
+</section>
+
+<!-- CAKE -->
+<section id="cake">
+  <h2>Waktunya tiup lilin! 🕯️</h2>
+  <p class="instruction">Klik satu-satu setiap lilinnya sampai padam semua</p>
+
+  <div class="cake-scene">
+    <div class="candles" id="candles">
+      <div class="candle" data-i="1"><span class="flame"></span><span class="smoke">💨</span></div>
+      <div class="candle" data-i="2"><span class="flame"></span><span class="smoke">💨</span></div>
+      <div class="candle" data-i="3"><span class="flame"></span><span class="smoke">💨</span></div>
+    </div>
+    <div class="cake-body">
+      <div class="tier top"></div>
+      <div class="tier bottom"></div>
+      <div class="drip"></div>
+      <div class="plate"></div>
+    </div>
+    <div class="cake-message" id="cakeMessage">Semoga semua impianmu terkabul, Ayca </div>
+    <button class="next-btn" id="galleryBtn">Lihat FOTO TERGEMAZZZZZ 📸</button>
+  </div>
+</section>
+
+<!-- Foto -->
+<section id="gallery">
+  <h2>FOTO TERGEMAZZ IBUZ 📸</h2>
+  <p class="instruction">()</p>
+
+  <div class="gallery-grid">
+    <!--
+     .
+    -->
+    <div class="polaroid">
+      <div class="frame">
+        <img src="images/foto1.jpeg" alt="IBUZZZZ CEKCIIII"
+             onerror="this.replaceWith(Object.assign(document.createElement('span'), {textContent:'taruh foto 1 di sini 💗'}))">
+      </div>
+      <div class="cap">IBUZZZZ CEKCIIII</div>
+    </div>
+    <div class="polaroid">
+      <div class="frame">
+        <img src="images/foto2.jpeg" alt="IMUT BEJIR HEHEEEEE KECIL"
+             onerror="this.replaceWith(Object.assign(document.createElement('span'), {textContent:'taruh foto 2 di sini 💗'}))">
+      </div>
+      <div class="cap">IMUT BEJIR HEHEEEEE KECIL</div>
+    </div>
+    <div class="polaroid">
+      <div class="frame">
+        <img src="images/foto3.jpeg" alt="AAMBEKAN WAEEEEE"
+             onerror="this.replaceWith(Object.assign(document.createElement('span'), {textContent:'taruh foto 3 di sini 💗'}))">
+      </div>
+      <div class="cap">AAMBEKAN WAEEEEE</div>
+    </div>
+    <div class="polaroid">
+      <div class="frame">
+        <img src="images/foto4.jpeg" alt="SUKSESSSS DAN PINTARRRRR"
+             onerror="this.replaceWith(Object.assign(document.createElement('span'), {textContent:'taruh foto 4 di sini 💗'}))">
+      </div>
+      <div class="cap">SUKSESSSS DAN PINTARRRRR</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<section id="footer">
+  <h2 class="script">Makasih udah selalu ada di dekat aku.<br>Aku sayang, cinta, dan obsess sama kamu, Ayca. 💗</h2>
+
+  <!--
+    
+  -->
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+
+  <div class="made">dibuat dengan sepenuh hati, khusus untuk Ayca 💗</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
